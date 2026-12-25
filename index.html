@@ -2,307 +2,186 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Yalini C M | AI & Data Science Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yalini C M | Portfolio</title>
+    <meta name="description" content="Portfolio of Yalini C M, Artificial Intelligence and Data Science student.">
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: Arial, sans-serif;
-      background: #0b1120;
-      color: #e5e7eb;
-      line-height: 1.7;
-    }
-
-    nav {
-      position: sticky;
-      top: 0;
-      background: #111827;
-      padding: 18px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      z-index: 10;
-    }
-
-    nav h2 { color: #38bdf8; }
-
-    nav a {
-      color: #e5e7eb;
-      text-decoration: none;
-      margin-left: 16px;
-    }
-
-    nav a:hover { color: #38bdf8; }
-
-    section {
-      padding: 65px 10%;
-    }
-
-    .hero {
-      min-height: 75vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
-
-    .hero h1 {
-      font-size: clamp(36px, 6vw, 58px);
-      color: white;
-      line-height: 1.2;
-    }
-
-    .hero h1 span { color: #38bdf8; }
-
-    .hero p {
-      max-width: 650px;
-      margin: 20px 0;
-      color: #cbd5e1;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 11px 22px;
-      background: #0284c7;
-      color: white;
-      border-radius: 7px;
-      text-decoration: none;
-      margin: 8px 8px 0 0;
-    }
-
-    .btn:hover { background: #0369a1; }
-
-    h2.section-title {
-      color: #38bdf8;
-      font-size: 30px;
-      margin-bottom: 25px;
-    }
-
-    .card {
-      background: #172033;
-      padding: 22px;
-      border-radius: 12px;
-      border: 1px solid #29364d;
-      margin-bottom: 18px;
-    }
-
-    .card h3 { color: #7dd3fc; }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 18px;
-    }
-
-    .tag {
-      display: inline-block;
-      background: #26364e;
-      color: #bae6fd;
-      padding: 5px 12px;
-      border-radius: 20px;
-      margin: 5px 4px 0 0;
-      font-size: 14px;
-    }
-
-    a { color: #7dd3fc; }
-
-    footer {
-      text-align: center;
-      padding: 25px;
-      background: #111827;
-      color: #94a3b8;
-    }
-
-    @media (max-width: 600px) {
-      nav { padding: 15px 5%; }
-      nav a { margin-left: 8px; font-size: 14px; }
-      section { padding: 45px 7%; }
-    }
-  </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<nav>
-  <h2>Yalini.</h2>
-  <div>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#experience">Experience</a>
-    <a href="#contact">Contact</a>
-  </div>
-</nav>
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">YALINI<span>.</span></a>
 
-<section class="hero">
-  <h1>Hello, I'm <span>Yalini C M</span></h1>
-  <h2>AI & Data Science Student</h2>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-  <p>
-    An enthusiastic Artificial Intelligence and Data Science student
-    interested in exploring Generative AI, intelligent applications,
-    automation and real-world problem solving.
-  </p>
+    <main>
+        <section id="home" class="hero">
+            <p class="intro">HELLO, WELCOME TO MY PORTFOLIO</p>
 
-  <div>
-    <a class="btn" href="#projects">Explore My Projects</a>
-    <a class="btn"
-       href="https://www.linkedin.com/in/yalini-c-m-08393b331/"
-       target="_blank">LinkedIn Profile</a>
-  </div>
-</section>
+            <h1>I'm <span>Yalini C M</span></h1>
 
-<section id="about">
-  <h2 class="section-title">About Me</h2>
-  <div class="card">
-    <p>
-      I am pursuing B.Tech in Artificial Intelligence and Data Science.
-      I enjoy learning new technologies and applying my knowledge
-      through practical projects and technical activities.
+            <h2>Artificial Intelligence & Data Science Student</h2>
 
-      My interests include AI applications, Generative AI, agent-based
-      workflows and automation. I believe in continuous learning
-      and improving through hands-on experience.
-    </p>
-  </div>
-</section>
+            <p class="hero-description">
+                Exploring Artificial Intelligence, Generative AI and
+                innovative technology to solve real-world problems.
+            </p>
 
-<section id="skills">
-  <h2 class="section-title">Technical Skills</h2>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">Explore Projects</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            </div>
+        </section>
 
-  <div class="card">
-    <h3>Programming Languages</h3>
-    <span class="tag">Python - Basic</span>
-    <span class="tag">Java - Basic</span>
-  </div>
+        <section id="about" class="section">
+            <p class="section-label">GET TO KNOW ME</p>
+            <h2>About Me</h2>
 
-  <div class="card">
-    <h3>Development Tools</h3>
-    <span class="tag">VS Code</span>
-    <span class="tag">Eclipse</span>
-  </div>
+            <div class="content-card">
+                <p>
+                    I am a B.Tech Artificial Intelligence and Data Science
+                    student at Velalar College of Engineering and Technology.
 
-  <div class="card">
-    <h3>Technologies Explored</h3>
-    <span class="tag">Generative AI</span>
-    <span class="tag">n8n</span>
-    <span class="tag">RAG</span>
-    <span class="tag">MCP</span>
-    <span class="tag">Promptfoo</span>
-    <span class="tag">Ollama</span>
-    <span class="tag">Langfuse</span>
-  </div>
-</section>
+                    I am interested in Artificial Intelligence, Machine
+                    Learning, Generative AI and automation.
 
-<section id="projects">
-  <h2 class="section-title">Projects</h2>
+                    I enjoy exploring new technologies, learning through
+                    practical experiences and developing solutions that
+                    address real-world challenges.
 
-  <div class="grid">
-    <div class="card">
-      <h3>Machine Failure Detection</h3>
-      <p>
-        A predictive maintenance demonstration using machine
-        operating data and a Random Forest classification model
-        to identify potential machine failures.
-      </p>
-      <span class="tag">Python</span>
-      <span class="tag">Machine Learning</span>
-      <span class="tag">Gradio</span>
-    </div>
+                    My goal is to continuously improve my technical
+                    knowledge and grow as a technology professional.
+                </p>
+            </div>
+        </section>
 
-    <div class="card">
-      <h3>Facial Emotion Detector</h3>
-      <p>
-        An AI-based project exploring facial emotion recognition
-        through image analysis.
-      </p>
-      <span class="tag">Python</span>
-      <span class="tag">AI</span>
-      <span class="tag">Computer Vision</span>
-    </div>
+        <section id="skills" class="section">
+            <p class="section-label">WHAT I KNOW</p>
+            <h2>Technical Skills</h2>
 
-    <div class="card">
-      <h3>Currency Converter</h3>
-      <p>
-        A currency conversion application that uses API integration
-        to retrieve exchange-rate information.
-      </p>
-      <span class="tag">Python</span>
-      <span class="tag">API Integration</span>
-    </div>
-  </div>
-</section>
+            <div class="card-grid">
+                <div class="content-card">
+                    <h3>Programming</h3>
+                    <p>Python – Basic</p>
+                    <p>Java – Basic</p>
+                </div>
 
-<section id="experience">
-  <h2 class="section-title">Experience & Certifications</h2>
+                <div class="content-card">
+                    <h3>Development Tools</h3>
+                    <p>VS Code</p>
+                    <p>Eclipse</p>
+                </div>
 
-  <div class="card">
-    <h3>Malayamart – AI and Marketing Internship</h3>
-    <p>June 15 – July 3, 2026</p>
-  </div>
+                <div class="content-card">
+                    <h3>Technologies Explored</h3>
+                    <p>Generative AI</p>
+                    <p>n8n and AI Agents</p>
+                    <p>RAG and MCP</p>
+                </div>
+            </div>
+        </section>
 
-  <div class="card">
-    <h3>Generative & Agentic AI Workshop</h3>
-    <p>Nunnari Academy / Nunnari Labs</p>
-    <p>Deploying LLMs and Agents On-Prem</p>
-  </div>
+        <section id="projects" class="section">
+            <p class="section-label">MY WORK</p>
+            <h2>Projects</h2>
 
-  <div class="card">
-    <h3>NPTEL Certifications</h3>
-    <ul>
-      <li>Human Computer Interaction</li>
-      <li>Enhancing Soft Skills and Personality</li>
-      <li>Introduction to Industry 4.0 and Industrial Internet of Things</li>
-    </ul>
-  </div>
+            <div class="card-grid">
 
-  <div class="card">
-    <h3>UI/UX Design MasterClass</h3>
-    <p>NoviTech R&D – July 20 to August 27, 2026</p>
-  </div>
-</section>
+                <div class="content-card">
+                    <h3>Machine Failure Detection</h3>
+                    <p>
+                        A predictive maintenance demonstration using
+                        machine operating data and a Random Forest
+                        classification model to identify potential
+                        equipment failures.
+                    </p>
+                    <span>Python | Machine Learning | Gradio</span>
+                </div>
 
-<section id="learning">
-  <h2 class="section-title">Learning Journey</h2>
-  <div class="card">
-    <h3>My Generative AI Learning Journey</h3>
-    <p>
-      A four-day Value Added Course covering Generative AI,
-      Agentic AI, RAG, MCP, n8n and multi-agent workflows.
-    </p>
-    <a href="Blog.md">Read My Course Blog →</a>
-  </div>
-</section>
+                <div class="content-card">
+                    <h3>Facial Emotion Detector</h3>
+                    <p>
+                        An AI-based project exploring facial emotion
+                        recognition through image analysis.
+                    </p>
+                    <span>Python | AI | Computer Vision</span>
+                </div>
 
-<section id="contact">
-  <h2 class="section-title">Let's Connect</h2>
-  <div class="card">
-    <p>Interested in technology, AI and learning opportunities?</p>
-    <p>
-      LinkedIn:
-      <a href="https://www.linkedin.com/in/yalini-c-m-08393b331/"
-         target="_blank">Connect with me</a>
-    </p>
-    <p>
-      GitHub:
-      <a href="https://github.com/cmyalini"
-         target="_blank">View my repositories</a>
-    </p>
-  </div>
-</section>
+                <div class="content-card">
+                    <h3>Currency Converter</h3>
+                    <p>
+                        A currency conversion application that uses
+                        API integration to retrieve exchange-rate
+                        information.
+                    </p>
+                    <span>Python | API Integration</span>
+                </div>
 
-<footer>
-  <p>© 2026 Yalini C M | Built with HTML and CSS</p>
-</footer>
+            </div>
+        </section>
 
+        <section id="experience" class="section">
+            <p class="section-label">MY JOURNEY</p>
+            <h2>Experience & Certifications</h2>
+
+            <div class="content-card">
+                <h3>Malayamart – AI and Marketing Internship</h3>
+                <p>June 15 – July 3, 2026</p>
+            </div>
+
+            <div class="content-card">
+                <h3>Generative & Agentic AI Workshop</h3>
+                <p>Nunnari Academy / Nunnari Labs</p>
+                <p>Deploying LLMs and Agents On-Prem</p>
+            </div>
+
+            <div class="content-card">
+                <h3>UI/UX Design MasterClass</h3>
+                <p>NoviTech R&D | July–August 2026</p>
+            </div>
+
+            <div class="content-card">
+                <h3>NPTEL Certifications</h3>
+                <p>Human Computer Interaction</p>
+                <p>Enhancing Soft Skills and Personality</p>
+                <p>Introduction to Industry 4.0 and Industrial IoT</p>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <p class="section-label">GET IN TOUCH</p>
+            <h2>Let's Connect</h2>
+
+            <div class="content-card">
+                <p>I'm always interested in learning and exploring new opportunities.</p>
+
+                <div class="contact-links">
+                    <a href="https://github.com/cmyalini" target="_blank">GitHub</a>
+
+                    <a href="https://www.linkedin.com/in/yalini-c-m-08393b331/"
+                       target="_blank">LinkedIn</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Yalini C M. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
